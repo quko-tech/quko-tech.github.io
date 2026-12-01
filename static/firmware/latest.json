@@ -3,22 +3,14 @@
     {
       "version": 0.9997,
       "file": "https://quko.es/firmware/0.9997/fw_kosoku_0.9997_hwv5.bin",
-      "update_channel": "production",
-      "hw_version": 5
-    },
-    {
-      "version": 0.1,
-      "file": "https://quko.es/firmware/0.9993/fw_kosoku_0.9993_hwv4.bin",
-      "update_channel": "production",
-      "hw_version": 4
+      "update_channel": "production"
     }
   ],
   "firmware_encrypted": [
     {
       "version": 1.0011,
       "file": "https://quko.es/firmware/1.0011/fw_kosoku_1.0011_hwv5.bin.enc",
-      "update_channel": "production",
-      "hw_version": 5
+      "update_channel": "production"
     }
   ],
   "html_versions": [
