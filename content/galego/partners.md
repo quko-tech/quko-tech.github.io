@@ -49,7 +49,7 @@ sections:
       - title: "Revisión da integración."
         text: "QUKO avalía o produto existente, o uso proposto, o tratamento dos datos e os permisos solicitados."
       - title: "Confirmación por correo electrónico."
-        text: "O representante autorizado confirma por correo electrónico estes requisitos e as condicións acordadas con QUKO. As condicións de protección de datos esixidas legalmente tamén deben acordarse antes de acceder aos datos."
+        text: "O representante autorizado confirma por correo electrónico estes requisitos e as condicións acordadas con QUKO. As condicións de protección de datos esixidas legalmente entre QUKO e o partner tamén deben acordarse antes de acceder aos datos."
       - title: "Demostración da integración."
         text: "A solicitante demostra a integración, incluídos o consentimento, a seguridade e a eliminación de datos. QUKO debe autorizar previamente calquera acceso necesario para esta revisión."
       - title: "Aprobación manual para produción."
@@ -97,6 +97,7 @@ sections:
       - "Mantén medidas técnicas e organizativas adecuadas para os datos tratados. Protexe as credenciais e limita o acceso ao persoal autorizado."
       - "Proporciona información clara sobre privacidade, obtén os consentimentos necesarios e respecta os dereitos de acceso, eliminación e retirada do consentimento dos usuarios."
       - "Notifica inmediatamente a QUKO por correo electrónico calquera compromiso de credenciais, acceso non autorizado, incidente de seguridade ou imposibilidade de cumprir estes requisitos."
+      - "Estes requisitos, xunto coas condicións confirmadas por correo electrónico, son o único acordo sobre os datos obtidos mediante a Partner API, e vinculan só a QUKO e ao partner. O partner recibe os datos de cada deportista por autorización dese deportista, como responsable independente do seu propio tratamento. QUKO non subscribe acordos de protección ou de tratamento de datos sobre eses datos cos clientes, federacións, clubs ou outros terceiros do partner."
   - id: "service-providers"
     eyebrow: "08 · Provedores de servizos"
     title: "Aprobación previa para o acceso externo"
@@ -110,6 +111,7 @@ sections:
     paragraphs:
       - "Cando un deportista retire a súa autorización ou elimine a súa conta, deixa de acceder aos seus datos e de utilizalos, e elimina todos os datos obtidos mediante a integración e os resultados derivados deles. Cando QUKO revogue o acceso da aplicación ou remate a participación, esta obriga aplícase a todos os datos do programa que conserve o partner."
     points:
+      - "Completa a eliminación nun prazo de 30 días desde que o deportista retire a súa autorización ou elimine a súa conta (QUKO comunícao cos webhooks authorization.revoked e user.deregistered, que tamén recolle o feed de eventos) ou desde que remate o acceso."
       - "Elimina as copias de bases de datos, ficheiros, cachés, rexistros, exportacións, informes e copias de seguridade, incluídas as que conserve calquera entidade que actúe por conta do partner."
       - "Non conserves conxuntos de datos anonimizados, agregacións, métricas derivadas nin outros resultados como alternativa á eliminación dos datos obtidos."
       - "A integración debe ser capaz de cumprir esta obriga de eliminación. Revogar as credenciais da API non elimina por si só as copias xa obtidas."

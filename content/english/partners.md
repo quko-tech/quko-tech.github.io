@@ -49,7 +49,7 @@ sections:
       - title: "Integration review."
         text: "QUKO assesses the existing product, proposed use, data handling and requested permissions."
       - title: "Confirmation by email."
-        text: "The authorised representative confirms these requirements and the conditions agreed with QUKO by email. Any legally required data protection terms must also be agreed before data is accessed."
+        text: "The authorised representative confirms these requirements and the conditions agreed with QUKO by email. Any legally required data protection terms between QUKO and the partner must also be agreed before data is accessed."
       - title: "Integration demonstration."
         text: "The applicant demonstrates the integration, including consent, security and deletion handling. Any access required for this review must first be authorised by QUKO."
       - title: "Manual production approval."
@@ -97,6 +97,7 @@ sections:
       - "Maintain appropriate technical and organisational safeguards for the data handled. Protect credentials and restrict access to authorised personnel."
       - "Provide clear privacy information, obtain required consent, and respect users’ access, deletion and withdrawal rights."
       - "Notify QUKO immediately by email of compromised credentials, unauthorised access, security incidents or an inability to comply with these requirements."
+      - "These requirements, together with the conditions confirmed by email, are the only agreement on data obtained through the Partner API, and they bind QUKO and the partner alone. The partner receives each athlete’s data on that athlete’s authorisation, as an independent controller responsible for its own processing. QUKO does not enter into data protection or processing agreements about that data with the partner’s customers, federations, clubs or other third parties."
   - id: "service-providers"
     eyebrow: "08 · Service providers"
     title: "Prior approval for outside access"
@@ -110,6 +111,7 @@ sections:
     paragraphs:
       - "When an athlete withdraws authorisation or deletes their account, stop accessing and using their data and delete all data obtained through the integration and all results derived from it. When QUKO revokes the application’s access or participation ends, this obligation applies to all programme data held by the partner."
     points:
+      - "Complete the deletion within 30 days of the athlete withdrawing authorisation or deleting their account (QUKO announces both with the authorization.revoked and user.deregistered webhooks, also kept in the events feed), or of access ending."
       - "Delete copies from databases, files, caches, logs, exports, reports and backups, including copies held by anyone acting for the partner."
       - "Do not retain anonymised datasets, aggregates, derived metrics or other results as a substitute for deleting the retrieved data."
       - "The integration must be capable of fulfilling this deletion obligation. Revoking API credentials alone does not delete copies already retrieved."

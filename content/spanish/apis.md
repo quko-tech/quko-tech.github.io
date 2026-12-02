@@ -34,7 +34,7 @@ apis:
   text: Crea integraciones aprobadas con los datos que cada deportista autoriza expresamente a tu aplicación a consultar.
   access: Empresas aprobadas · Solo lectura
   detail: Requiere aprobación de QUKO y consentimiento de cada deportista. El acceso está limitado por permisos
-    y privacidad, con webhooks y QukoSim autorizados. Se excluyen los datos de origen Garmin y sus derivados.
+    y privacidad, con webhooks, feed de eventos y QukoSim autorizados. Se excluyen los datos de origen Garmin y sus derivados.
   icon: fa-link
   url: https://dev.quko.es/v1/docs/partner
 - id: session

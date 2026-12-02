@@ -32,7 +32,7 @@ apis:
   text: Build approved integrations using the data athletes explicitly authorise your application to read.
   access: Approved companies · Read-only
   detail: QUKO approval and each athlete’s consent are required. Access is scoped and privacy limited, with approved
-    webhooks and QukoSim embeds. Garmin-origin and Garmin-derived data are excluded.
+    webhooks, an events feed and QukoSim embeds. Garmin-origin and Garmin-derived data are excluded.
   icon: fa-link
   url: https://dev.quko.es/v1/docs/partner
 - id: session
