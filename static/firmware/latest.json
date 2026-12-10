@@ -15,14 +15,14 @@
   ],
   "firmware_encrypted": [
     {
-      "version": 1.0012,
-      "file": "https://quko.es/firmware/1.0012/fw_kosoku_1.0012_hwv5.bin.enc",
+      "version": 1.0025,
+      "file": "https://quko.es/firmware/1.0025/fw_kosoku_1.0025_hwv5.bin.enc",
       "update_channel": "production",
       "hw_version": 5
     },
     {
-      "version": 1.0012,
-      "file": "https://quko.es/firmware/1.0012/fw_kosoku_1.0012_hwv4.bin.enc",
+      "version": 1.0025,
+      "file": "https://quko.es/firmware/1.0025/fw_kosoku_1.0025_hwv4.bin.enc",
       "update_channel": "production",
       "hw_version": 4
     }
