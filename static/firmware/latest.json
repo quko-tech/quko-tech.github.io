@@ -21,12 +21,6 @@
       "hw_version": 5
     },
     {
-      "version": 1.0025,
-      "file": "https://quko.es/firmware/1.0025/fw_kosoku_1.0025_hwv4.bin.enc",
-      "serial_num": "KAAA0001",
-      "hw_version": 4
-    },
-    {
       "version": 1.0012,
       "file": "https://quko.es/firmware/1.0012/fw_kosoku_1.0012_hwv4.bin.enc",
       "update_channel": "production",
